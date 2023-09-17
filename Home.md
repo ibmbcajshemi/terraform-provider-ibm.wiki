@@ -50,4 +50,8 @@ osdDevicePaths = null
 osdSize = "1024Gi"
 osdStorageClassName = "ibmc-vpc-block-metro-10iops-tier"
 workerNodes =  "10.240.0.180,10.240.0.181,10.240.0.182,10.240.0.183,10.240.0.184,10.240.0.185"
+
 ```
+
+`oc describe storagecluster -n openshift-storage`
+`oc get ocscluster -o yaml`    
