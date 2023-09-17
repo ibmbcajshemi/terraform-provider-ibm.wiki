@@ -12,3 +12,36 @@ ODF creates three times the specified number. For example, if I enter 1, ODF cre
 ```
 oc edit ocscluster ocscluster-auto
 ```
+
+`schematics.tfvars`
+
+```
+## DEFAULT VALUES ARE SET ##
+## Please change according to your configuratiom ##
+
+
+# To enable ODF AddOn on your cluster
+ibmcloud_api_key = "mXZ14dHromOJj31G3EUNRi0hpmI4SQ7CvRuEe9LODDWR"
+cluster = "cjt2b7vd0bugsjl50h7g"
+region = "us-south"
+odfVersion = "4.13.0"
+
+
+# To create the Ocscluster Custom Resource Definition, with the following specs
+autoDiscoverDevices = "false"
+billingType = "advanced"
+clusterEncryption = "false"
+hpcsBaseUrl = null
+hpcsEncryption = "false"
+hpcsInstanceId = null
+hpcsSecretName = null
+hpcsServiceName = null
+hpcsTokenUrl = null
+ignoreNoobaa = "false"
+numOfOsd = "2"
+ocsUpgrade = "true"
+osdDevicePaths = null
+osdSize = "1024Gi"
+osdStorageClassName = "ibmc-vpc-block-metro-10iops-tier"
+workerNodes =  "10.240.0.180,10.240.0.181,10.240.0.182,10.240.0.183,10.240.0.184,10.240.0.185"
+```
