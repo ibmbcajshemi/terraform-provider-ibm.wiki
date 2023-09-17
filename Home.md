@@ -15,6 +15,10 @@ oc edit ocscluster ocscluster-auto
 
 `schematics.tfvars`
 
+`terraform init
+terraform plan --var-file schematics.tfvars
+terraform apply --var-file schematics.tfvars`
+
 ```
 ## DEFAULT VALUES ARE SET ##
 ## Please change according to your configuratiom ##
